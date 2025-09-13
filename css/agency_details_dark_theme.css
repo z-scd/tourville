@@ -1,0 +1,69 @@
+.agency-details-container {
+    background-color: #343a40;
+    color: #f8f9fa;
+}
+
+.agency-details-h2,
+.agency-details-h3 {
+    color: #17a2b8;
+}
+
+.agency-details-search-form .form-control,
+.agency-details-search-input {
+    background-color: #495057;
+    color: #f8f9fa;
+    border-color: #6c757d;
+}
+
+.agency-details-search-form .form-control::placeholder,
+.agency-details-search-input::placeholder {
+    color: #ced4da;
+}
+
+.agency-details-search-btn {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: #fff;
+}
+
+.agency-details-search-btn:hover {
+    background-color: #138496;
+    border-color: #138496;
+}
+
+.agency-details-card-body {
+    background-color: #495057;
+    color: #f8f9fa;
+}
+
+.agency-details-card-title {
+    color: #17a2b8;
+}
+
+.agency-details-card-text {
+    color: #ced4da;
+}
+
+.agency-details-card-btn {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: #fff;
+}
+
+.agency-details-card-btn:hover {
+    background-color: #138496;
+    border-color: #138496;
+}
+
+.agency-details-review-card {
+    background-color: #495057;
+    color: #f8f9fa;
+}
+
+.agency-details-review-username {
+    color: #17a2b8;
+}
+
+.agency-details-review-text {
+    color: #ced4da;
+}

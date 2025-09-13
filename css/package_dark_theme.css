@@ -1,0 +1,164 @@
+.package-dark-theme-jumbotron {
+    background-color: #343a40 !important;
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-container {
+    background-color: #343a40 !important;
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-h1,
+.package-dark-theme-h3,
+.package-dark-theme-h4 {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-h5 {
+    color: #adb5bd !important;
+}
+
+.package-dark-theme-lead {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-link {
+    color: #007bff !important;
+}
+
+.package-dark-theme-text {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-nav-tabs {
+    background-color: #495057 !important;
+    border-bottom: 1px solid #6c757d !important;
+}
+
+.package-dark-theme-nav-item .package-dark-theme-nav-link {
+    color: #f8f9fa !important;
+    border: 1px solid #6c757d !important;
+    border-bottom-color: transparent !important;
+}
+
+.package-dark-theme-nav-item .package-dark-theme-nav-link.active {
+    background-color: #343a40 !important;
+    color: #f8f9fa !important;
+    border-color: #6c757d !important;
+    border-bottom-color: #343a40 !important;
+}
+
+.package-dark-theme-tab-content {
+    background-color: #495057 !important;
+    color: #f8f9fa !important;
+    border: 1px solid #6c757d !important;
+    border-top: none !important;
+    padding: 15px;
+}
+
+.package-dark-theme-tab-pane {
+    background-color: #495057 !important;
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane h4 {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane p {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-tab-pane ul li {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-tab-pane .list-unstyled li i {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .list-unstyled li span {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-tab-pane .border-success {
+    border-color: #28a745 !important;
+}
+
+.package-dark-theme-tab-pane .border-danger {
+    border-color: #dc3545 !important;
+}
+
+.package-dark-theme-tab-pane .border-primary {
+    border-color: #007bff !important;
+}
+
+.package-dark-theme-tab-pane .img-thumbnail {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+}
+
+.package-dark-theme-tab-pane .modal-content {
+    background-color: #343a40 !important;
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .modal-header {
+    border-bottom: 1px solid #6c757d !important;
+}
+
+.package-dark-theme-tab-pane .modal-footer {
+    border-top: 1px solid #6c757d !important;
+}
+
+.package-dark-theme-tab-pane .close {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .review-card {
+    background-color: #495057 !important;
+    border: 1px solid #6c757d !important;
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .review-username {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .review-text {
+    color: #e9ecef !important;
+}
+
+.package-dark-theme-tab-pane .form-group label {
+    color: #f8f9fa !important;
+}
+
+.package-dark-theme-tab-pane .form-control {
+    background-color: #6c757d !important;
+    color: #f8f9fa !important;
+    border: 1px solid #6c757d !important;
+}
+
+.package-dark-theme-tab-pane .form-control::placeholder {
+    color: #adb5bd !important;
+}
+
+.package-dark-theme-tab-pane .btn-primary {
+    background-color: #007bff !important;
+    border-color: #007bff !important;
+}
+
+.package-dark-theme-tab-pane .btn-primary:hover {
+    background-color: #0056b3 !important;
+    border-color: #0056b3 !important;
+}
+
+.package-dark-theme-tab-pane .btn-secondary {
+    background-color: #6c757d !important;
+    border-color: #6c757d !important;
+}
+
+.package-dark-theme-tab-pane .btn-secondary:hover {
+    background-color: #5a6268 !important;
+    border-color: #545b62 !important;
+}

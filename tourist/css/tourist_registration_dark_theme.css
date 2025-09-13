@@ -1,0 +1,64 @@
+.tourist-registration-container {
+    background-color: #343a40;
+    color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.tourist-registration-h2 {
+    color: #f8f9fa;
+}
+
+.tourist-registration-form {
+    background-color: #454d55;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.tourist-registration-form-group {
+    margin-bottom: 15px;
+}
+
+.tourist-registration-label {
+    color: #f8f9fa;
+    font-weight: bold;
+}
+
+.tourist-registration-input {
+    background-color: #6c757d;
+    color: #f8f9fa;
+    border: 1px solid #5a6268;
+}
+
+.tourist-registration-input::placeholder {
+    color: #dee2e6;
+}
+
+.tourist-registration-input:focus {
+    background-color: #5a6268;
+    color: #f8f9fa;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.tourist-registration-btn {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.tourist-registration-btn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.tourist-registration-cancel-btn {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.tourist-registration-cancel-btn:hover {
+    background-color: #5a6268;
+    border-color: #5a6268;
+}

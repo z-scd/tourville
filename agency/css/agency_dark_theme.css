@@ -1,0 +1,60 @@
+/* Custom dark theme styles for agency section */
+body {
+    background-color: #1a202c;
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-main {
+    background-color: #1a202c;
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-h1 {
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-breadcrumb {
+    background-color: #2d3748;
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-breadcrumb .breadcrumb-item.active {
+    color: #cbd5e0;
+}
+
+.agency-dark-theme-card {
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-card-dark {
+    background-color: #2d3748;
+}
+
+.agency-dark-theme-card-info {
+    background-color: #3182ce;
+}
+
+.agency-dark-theme-card-secondary {
+    background-color: #4a5568;
+}
+
+.agency-dark-theme-card-light {
+    background-color: #edf2f7;
+    color: #2d3748;
+}
+
+.agency-dark-theme-card-warning {
+    background-color: #d69e2e;
+}
+
+.agency-dark-theme-card-primary {
+    background-color: #4299e1;
+}
+
+.agency-dark-theme-card-link {
+    color: #e2e8f0;
+}
+
+.agency-dark-theme-card-link-dark {
+    color: #2d3748;
+}
